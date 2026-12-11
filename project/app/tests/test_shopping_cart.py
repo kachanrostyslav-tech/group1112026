@@ -1,6 +1,4 @@
-import pytest
-
-from shopping_cart import ShoppingCart
+from models.shopping_cart import ShoppingCart
 
 
 class TestShoppingCart:

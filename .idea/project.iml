@@ -3,6 +3,7 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$/project">
       <sourceFolder url="file://$MODULE_DIR$/project/app" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/project/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/project/.venv" />
     </content>
     <orderEntry type="jdk" jdkName="~/PycharmProjects/group1112026/project/.venv" jdkType="Python SDK" />

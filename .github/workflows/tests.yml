@@ -1,22 +1,22 @@
 name: my tests
 
 on:
+  push:
   pull_request:
 
+jobs:
+  testing_with_pytest_Rostyslav_Kachan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone repo
+        uses: actions/checkout@v4
 
-  jobs:
-    testing_with_pytest:
-      runs_on: ubuntu-latest
-      steps:
-        - name: clone repo
-          uses: action/checkout@v7
+      - name: hello
+        run: echo "welcome"
 
-        - name: hello
-          run: echo "welcome"
+      - name: Install uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
 
-        - name: Install uv
-          uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
-
-        - name: run tests!!!
-          working-directory: project/app
-          run: uv run -m pytest . -v -s
+      - name: run tests!!!
+        working-directory: project/app
+        run: uv run -m pytest . -v -s

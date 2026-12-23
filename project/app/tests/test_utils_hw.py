@@ -1,5 +1,5 @@
 import pytest
-from utils import calculate_discount, is_even, get_full_name
+from utils.utils import calculate_discount, is_even, get_full_name
 
 
 # calculate_discount: 5 tests

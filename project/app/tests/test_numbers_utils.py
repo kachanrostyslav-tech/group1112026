@@ -1,4 +1,4 @@
-from utils.numbers_utils import is_number_bigger_than_10
+from utils.utils import is_number_bigger_than_10
 
 def test_is_number_bigger_than_10_case_1():
     number = 9

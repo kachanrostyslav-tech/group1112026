@@ -1,6 +1,6 @@
 import uuid
 
-from utils.string_utils import clean_name
+from utils.utils import clean_name
 
 
 class BankAccount:

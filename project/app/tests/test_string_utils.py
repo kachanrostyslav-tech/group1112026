@@ -1,4 +1,4 @@
-from utils.string_utils import concatenate_strings
+from utils.utils import concatenate_strings
 def test_concatenate_strings():
     string_1 = "1"
     string_2 = "2"

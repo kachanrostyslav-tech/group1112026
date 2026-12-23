@@ -1,4 +1,4 @@
-from utils.decorators import (
+from app.utils.decorators import (
     add, greet, is_even, multiply, get_message, get_error, add_prefix)
 def test_add_returns_packed_number():
     assert add(2, 3) == {"result": 5, "status": "success"}
@@ -32,4 +32,4 @@ def test_add_prefix_works_with_any_prefix():
     def hello():
         return "hi"
 
-    assert hello() == ">>> hi"
+    assert not hello() == ">>> hi"

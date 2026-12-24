@@ -1,3 +1,6 @@
+from utils.decorators import add, greet, is_even, multiply
+
+
 def test_add_returns_packed_number():
     assert add(2, 3) == {"result": 5, "status": "success"}
 

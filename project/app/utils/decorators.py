@@ -25,6 +25,7 @@ def greet(name):
 def is_even(n):
     return n % 2 == 0
 
+
 def add_prefix(prefix):
     def decorator(func):
         def wrapper(*args, **kwargs):
@@ -45,6 +46,7 @@ def get_message():
 def get_error(code):
     return f"Failed with code {code}"
 
+
 if __name__ == "__main__":
     print(get_message())
     print(get_error(404))
@@ -52,4 +54,3 @@ if __name__ == "__main__":
     print(multiply(4, 6))
     print(greet("Olya"))
     print(is_even(7))
-

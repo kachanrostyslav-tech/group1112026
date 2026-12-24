@@ -1,4 +1,12 @@
-from utils.decorators import add, greet, is_even, multiply
+from utils.decorators import (
+    add,
+    add_prefix,
+    get_error,
+    get_message,
+    greet,
+    is_even,
+    multiply,
+)
 
 
 def test_add_returns_packed_number():
@@ -15,3 +23,19 @@ def test_greet_returns_packed_string():
 
 def test_is_even_returns_packed_bool():
     assert is_even(7) == {"result": False, "status": "success"}
+
+
+def test_get_message_has_info_prefix():
+    assert get_message() == "[INFO] Application started"
+
+
+def test_get_error_has_error_prefix_and_uses_arguments():
+    assert get_error(404) == "[ERROR] Failed with code 404"
+
+
+def test_add_prefix_works_with_any_prefix():
+    @add_prefix(">>>")
+    def hello():
+        return "hi"
+
+    assert hello() == ">>> hi"
